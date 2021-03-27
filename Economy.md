@@ -2,7 +2,7 @@ The economy used in the server is "Dodo Dollars." These can be used to buy roles
 
 Users can also gain money every 24 hours by using the ``,daily`` command
 
-## Economy
+## Commands
 | Command       | Alias                | Parameters                                | Description                                                 | Example                                  |
 |---------------|----------------------|-------------------------------------------|-------------------------------------------------------------|------------------------------------------|                                  
 | ,daily        | None                 | None                                      | Recieve your allowance, 24 hour cooldown                    | ,daily                                   
