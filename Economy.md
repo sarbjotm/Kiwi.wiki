@@ -2,8 +2,11 @@ The economy used in the server is "Dodo Dollars." These can be used to buy roles
 
 Users can also gain money every 24 hours by using the ``,daily`` command
 
-## Commands
+## Economy
 | Command       | Alias                | Parameters                                | Description                                                 | Example                                  |
 |---------------|----------------------|-------------------------------------------|-------------------------------------------------------------|------------------------------------------|                                  
 | ,daily        | None                 | None                                      | Recieve your allowance, 24 hour cooldown                    | ,daily                                   
 | ,bal        | ,balance                 | None                                    | View how much money you have                   | ,bal  
+| ,shop        | None                 | None                                      | View shop, and prices for items                    | ,shop                                   
+| ,buy        | None                 | int quantity, String role                                    | Buy x of role                   | ,buy 1 Dodo Red  
+| ,sell        | None                 | int quantity, String role                                    | Sell x of role                   | ,sell 1 Dodo Red 
