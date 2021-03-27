@@ -8,7 +8,7 @@ Roles can also be lost by
 * ``,sell Role`` which sells the role to the server  
 
 Roles can be gained and lost by trading
-* ,trade Your Role @User Their Role
+* ``,trade Your Role @User Their Role``
 
 User's can also choose what roles they would like to display on their main profile by using the ``,show`` ``,showall`` ``,hide`` ``,hideall`` commands. 
 
